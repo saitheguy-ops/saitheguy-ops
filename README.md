@@ -4,8 +4,10 @@ Mostly building software, also into physics and finance.
 
 Some things I've made:
 
-- [joby-stock-pitch](https://github.com/saitheguy-ops/joby-stock-pitch): valuing an air-taxi company that doesn't make money yet
-- [ai-finance-assistant](https://github.com/saitheguy-ops/ai-finance-assistant): a chat app for researching stocks
-- [sprint](https://github.com/saitheguy-ops/sprint): a simple focus timer
+- a data pipeline for donor records at InVita Healthcare (summer internship, code is private)
+- a cosmic ray detector out of a Raspberry Pi and a camera
+- autonomous routines for my VEX robotics team
+- some DIY finance tools: a [stock pitch builder](https://github.com/saitheguy-ops/joby-stock-pitch) and an [AI finance assistant](https://github.com/saitheguy-ops/ai-finance-assistant)
+- [sprint](https://github.com/saitheguy-ops/sprint), a sprint coach to stay productive
 
 [LinkedIn](https://linkedin.com/in/samarth-abhisheak-b896a2321) · [Email](mailto:samarthabhi2210@gmail.com)
